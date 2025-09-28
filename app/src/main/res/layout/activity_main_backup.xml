@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f5f5f5">
+
+    <!-- Splash Screen -->
+    <LinearLayout
+        android:id="@+id/splashLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#1a365d">
+
+        <ImageView
+            android:layout_width="220dp"
+            android:layout_height="280dp"
+            android:src="@drawable/first_responder_logo"
+            android:layout_marginBottom="20dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="First Responder Logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EHBO 112 Trainer"
+            android:textColor="#ffffff"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Training Simulator"
+            android:textColor="#ffa500"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Dialer Screen -->
+    <LinearLayout
+        android:id="@+id/dialerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="112 Simulator Training"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1a365d"
+            android:textAlignment="center"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Number Display -->
+        <TextView
+            android:id="@+id/numberDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/number_display_bg"
+            android:gravity="center"
+            android:textSize="32sp"
+            android:textColor="#333"
+            android:layout_marginBottom="30dp"
+            android:hint="Toets 112" />
+
+        <!-- Dialer Grid -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="4"
+            android:layout_marginBottom="30dp">
+
+            <Button android:id="@+id/btn1" style="@style/DialerButton" android:text="1" />
+            <Button android:id="@+id/btn2" style="@style/DialerButton" android:text="2" />
+            <Button android:id="@+id/btn3" style="@style/DialerButton" android:text="3" />
+            <Button android:id="@+id/btn4" style="@style/DialerButton" android:text="4" />
+            <Button android:id="@+id/btn5" style="@style/DialerButton" android:text="5" />
+            <Button android:id="@+id/btn6" style="@style/DialerButton" android:text="6" />
+            <Button android:id="@+id/btn7" style="@style/DialerButton" android:text="7" />
+            <Button android:id="@+id/btn8" style="@style/DialerButton" android:text="8" />
+            <Button android:id="@+id/btn9" style="@style/DialerButton" android:text="9" />
+            <Button android:id="@+id/btnStar" style="@style/DialerButton" android:text="*" />
+            <Button android:id="@+id/btn0" style="@style/DialerButton" android:text="0" />
+            <Button android:id="@+id/btnHash" style="@style/DialerButton" android:text="#" />
+
+        </GridLayout>
+
+        <!-- Call Controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/btnBackspace"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circular_button_gray"
+                android:src="@drawable/ic_backspace"
+                android:layout_marginEnd="40dp"
+                android:contentDescription="Backspace" />
+
+            <ImageButton
+                android:id="@+id/btnCall"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/circular_button_green"
+                android:src="@drawable/ic_call"
+                android:contentDescription="Bellen" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Call Screen -->
+    <LinearLayout
+        android:id="@+id/callLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:background="#1a365d"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="112"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#ffffff"
+            android:textAlignment="center"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/recordingIndicator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="● OPNAME ACTIEF"
+            android:textColor="#ff4444"
+            android:textAlignment="center"
+            android:textSize="16sp"
+            android:layout_marginBottom="40dp"
+            android:visibility="gone" />
+
+        <!-- Status Text -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/chat_bg"
+            android:padding="20dp"
+            android:layout_marginBottom="40dp">
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Verbinden..."
+                android:textColor="#333"
+                android:textSize="18sp"
+                android:lineSpacingExtra="8dp" />
+
+        </ScrollView>
+
+        <!-- Call Controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/speakerButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circular_button_gray"
+                android:src="@drawable/ic_volume_down"
+                android:layout_marginEnd="40dp"
+                android:contentDescription="Luidspreker" />
+
+            <ImageButton
+                android:id="@+id/btnEndCall"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/circular_button_red"
+                android:src="@drawable/ic_call_end"
+                android:contentDescription="Ophangen" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>
